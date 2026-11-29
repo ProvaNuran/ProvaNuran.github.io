@@ -3,42 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research | Nuran Farhana Prova</title>
-  <meta name="description" content="Publications and research.">
-  <meta name="theme-color" content="#D8CFF0">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B3166B'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' font-family='Georgia,serif' fill='white'%3EP%3C/text%3E%3C/svg%3E">
+  <title>Research, Nuran Farhana Prova</title>
+  <meta name="description" content="Nuran Farhana Prova, CSE at East West University, Dhaka. React developer and self supervised learning researcher with a Springer published paper.">
+  <meta name="theme-color" content="#F4F0FC">
+  <meta property="og:title" content="Nuran Farhana Prova">
+  <meta property="og:description" content="Frontend developer and machine learning researcher from Dhaka.">
+  <meta property="og:image" content="assets/prova.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 64V30a24 24 0 0 1 48 0v34z' fill='%23CDBCF4'/%3E%3Ctext x='32' y='54' font-size='34' font-weight='700' text-anchor='middle' font-family='Arial,sans-serif' fill='%23231A40'%3EP%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav class="nav" aria-label="Main">
-  <div class="wrap">
-    <a class="home" href="index.html">Prova</a>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="education.html">Education</a>
-    <a href="research.html" aria-current="page">Research</a>
-    <a href="projects.html">Projects</a>
-    <a href="experience.html">Experience</a>
-    <a href="skills.html">Skills</a>
-    <a href="contact.html">Contact</a>
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="index.html">Prova</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="research.html" class="on" aria-current="page">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="awards.html">Awards</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </div>
-</nav>
-<header class="page-head"><div class="wrap"><h1>Research</h1></div></header>
+</header>
 <main id="main">
-<section><div class="wrap"><h2>Publication</h2><div><div class="paper"><h3>UltrasoundNet: Deep Learning for Self-Supervised Breast Tumor Classification</h3>
-<p>Presented at the 4th International Conference on Innovations in Data Analytics (ICIDA 2025), 5-6 December 2025, and published in Springer Nature proceedings.</p>
-<p class="meta">With Wasimul Bari Rahat, Sadman Ryan, Rukaiya Binta Hossain, Sarfaraz Ahamed Shovon, Israt Jahan and Ahmed Wasif Reza.</p>
-<p><a href="https://scholar.google.com/citations?user=KCZ6KnJPvnQC&amp;hl=en">All publications on Google Scholar</a></p></div></div></div></section>
+<section class="sec">
+  <div class="sec-head"><h2>Research</h2><p>Self supervised learning, distillation and graph models for images and video.</p></div>
+  <div class="sec-body">
+
+    <article class="paper">
+      <p class="tag">Published, December 2025</p>
+      <h3>UltrasoundNet: Deep Learning for Self Supervised Breast Tumor Classification</h3>
+      <p>Presented at the 4th International Conference on Innovations in Data Analytics (ICIDA 2025), 5 to 6 December 2025, and published in Springer Nature proceedings. I am now extending this work into other medical image analysis tasks.</p>
+      <p class="small">With Wasimul Bari Rahat, Sadman Ryan, Rukaiya Binta Hossain, Sarfaraz Ahamed Shovon, Israt Jahan and Ahmed Wasif Reza.</p>
+      <p class="row-links">
+        <a href="https://www.researchgate.net/publication/414072384">View on ResearchGate</a>
+        <a href="https://scholar.google.com/citations?user=KCZ6KnJPvnQC&amp;hl=en">Google Scholar</a>
+        <button type="button" class="copy" id="copy-cite" data-cite="Nuran Farhana Prova et al. UltrasoundNet: Deep Learning for Self Supervised Breast Tumor Classification. 4th International Conference on Innovations in Data Analytics (ICIDA 2025), Springer Nature proceedings, December 5 to 6, 2025.">Copy citation</button>
+      </p>
+    </article>
+
+    <article class="challenge">
+      <p class="tag">Challenge entry, September 2026</p>
+      <h3>Who is Behind the Avatar? (WBA 2026)</h3>
+      <p>Participant in the WBA 2026 Challenge at the ACCV 2026 Workshop, Osaka University. The task was driver identity verification under generator domain shift. I developed landmark based ST-GCN and CTR-GCN pipelines.</p>
+      <table>
+        <caption class="sr">Overall AUC by model</caption>
+        <thead><tr><th scope="col">Pipeline</th><th scope="col">Overall AUC</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Landmark based ST-GCN</th><td>0.6632</td></tr>
+          <tr><th scope="row">Landmark based CTR-GCN</th><td>0.6618</td></tr>
+        </tbody>
+      </table>
+    </article>
+
+    <div class="ongoing">
+      <h3>In progress</h3>
+      <div class="two">
+        <div>
+          <h4>Dual teacher knowledge distillation</h4>
+          <p>Knowledge distillation and self supervised learning for rice classification.</p>
+        </div>
+        <div>
+          <h4>Chest X ray classification</h4>
+          <p>A hybrid of a CNN, a superpixel graph and GATv2, with conformal prediction.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
 </main>
 <footer>
-  <div class="wrap">
-    <span>Nuran Farhana Prova, Dhaka, Bangladesh</span>
-    <span class="social"><a href="https://github.com/ProvaNuran">GitHub</a><a href="https://www.linkedin.com/in/nuran-farhana-prova-047163387/">LinkedIn</a><a href="https://scholar.google.com/citations?user=KCZ6KnJPvnQC&amp;hl=en">Google Scholar</a></span>
+  <div class="foot-in">
+    <span>© <span id="yr">2026</span> Nuran Farhana Prova</span>
+    <a href="#main">Back to top</a>
   </div>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>
